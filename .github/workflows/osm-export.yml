@@ -12,6 +12,12 @@ on:
     - cron: '20 16 * * 6'
     - cron: '20 16 * * 2'
   workflow_dispatch:
+  push:
+    # Правка workflow или build.php сразу публикует свежую выгрузку: ручной запуск не нужен
+    branches: [main]
+    paths:
+      - '.github/workflows/osm-export.yml'
+      - 'build.php'
 
 permissions:
   contents: write
