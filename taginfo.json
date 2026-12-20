@@ -1,0 +1,562 @@
+{
+    "$schema": "https://raw.githubusercontent.com/taginfo/taginfo-projects/master/taginfo-project-schema.json",
+    "data_format": 1,
+    "data_url": "https://raw.githubusercontent.com/aeronavtik/madalhind-osm/main/taginfo.json",
+    "data_updated": "20261220T144638Z",
+    "project": {
+        "name": "MadalHind.ee store map",
+        "description": "Map of grocery stores, pharmacies, hardware stores and shopping centres in Estonia, with opening hours and links to the chains' current leaflets.",
+        "project_url": "https://madalhind.ee/kauplused/",
+        "doc_url": "https://github.com/aeronavtik/madalhind-osm#readme",
+        "icon_url": "https://madalhind.ee/templates/tmpl/images/favicons/favicon-16x16.png",
+        "contact_name": "MadalHind.ee",
+        "contact_email": "support@madalhind.ee"
+    },
+    "tags": [
+        {
+            "key": "shop",
+            "value": "supermarket",
+            "object_types": [
+                "node",
+                "way",
+                "area"
+            ],
+            "description": "Grocery and general stores shown on the store map"
+        },
+        {
+            "key": "shop",
+            "value": "convenience",
+            "object_types": [
+                "node",
+                "way",
+                "area"
+            ],
+            "description": "Grocery and general stores shown on the store map"
+        },
+        {
+            "key": "shop",
+            "value": "wholesale",
+            "object_types": [
+                "node",
+                "way",
+                "area"
+            ],
+            "description": "Grocery and general stores shown on the store map"
+        },
+        {
+            "key": "shop",
+            "value": "general",
+            "object_types": [
+                "node",
+                "way",
+                "area"
+            ],
+            "description": "Grocery and general stores shown on the store map"
+        },
+        {
+            "key": "shop",
+            "value": "department_store",
+            "object_types": [
+                "node",
+                "way",
+                "area"
+            ],
+            "description": "Grocery and general stores shown on the store map"
+        },
+        {
+            "key": "shop",
+            "value": "alcohol",
+            "object_types": [
+                "node",
+                "way",
+                "area"
+            ],
+            "description": "Alcohol shops (e.g. CityAlko, A1000 Market) shown with grocery stores"
+        },
+        {
+            "key": "shop",
+            "value": "mall",
+            "object_types": [
+                "node",
+                "way",
+                "area"
+            ],
+            "description": "Shopping centres on the store map"
+        },
+        {
+            "key": "shop",
+            "value": "doityourself",
+            "object_types": [
+                "node",
+                "way",
+                "area"
+            ],
+            "description": "Non-food stores shown on the store map"
+        },
+        {
+            "key": "shop",
+            "value": "hardware",
+            "object_types": [
+                "node",
+                "way",
+                "area"
+            ],
+            "description": "Non-food stores shown on the store map"
+        },
+        {
+            "key": "shop",
+            "value": "furniture",
+            "object_types": [
+                "node",
+                "way",
+                "area"
+            ],
+            "description": "Non-food stores shown on the store map"
+        },
+        {
+            "key": "shop",
+            "value": "variety_store",
+            "object_types": [
+                "node",
+                "way",
+                "area"
+            ],
+            "description": "Non-food stores shown on the store map"
+        },
+        {
+            "key": "shop",
+            "value": "chemist",
+            "object_types": [
+                "node",
+                "way",
+                "area"
+            ],
+            "description": "Non-food stores shown on the store map"
+        },
+        {
+            "key": "shop",
+            "value": "cosmetics",
+            "object_types": [
+                "node",
+                "way",
+                "area"
+            ],
+            "description": "Non-food stores shown on the store map"
+        },
+        {
+            "key": "shop",
+            "value": "perfumery",
+            "object_types": [
+                "node",
+                "way",
+                "area"
+            ],
+            "description": "Non-food stores shown on the store map"
+        },
+        {
+            "key": "shop",
+            "value": "houseware",
+            "object_types": [
+                "node",
+                "way",
+                "area"
+            ],
+            "description": "Non-food stores shown on the store map"
+        },
+        {
+            "key": "shop",
+            "value": "garden_centre",
+            "object_types": [
+                "node",
+                "way",
+                "area"
+            ],
+            "description": "Non-food stores shown on the store map"
+        },
+        {
+            "key": "shop",
+            "value": "interior_decoration",
+            "object_types": [
+                "node",
+                "way",
+                "area"
+            ],
+            "description": "Non-food stores shown on the store map"
+        },
+        {
+            "key": "shop",
+            "value": "household_linen",
+            "object_types": [
+                "node",
+                "way",
+                "area"
+            ],
+            "description": "Non-food stores shown on the store map"
+        },
+        {
+            "key": "shop",
+            "value": "bed",
+            "object_types": [
+                "node",
+                "way",
+                "area"
+            ],
+            "description": "Non-food stores shown on the store map"
+        },
+        {
+            "key": "shop",
+            "value": "electronics",
+            "object_types": [
+                "node",
+                "way",
+                "area"
+            ],
+            "description": "Non-food stores shown on the store map"
+        },
+        {
+            "key": "shop",
+            "value": "sports",
+            "object_types": [
+                "node",
+                "way",
+                "area"
+            ],
+            "description": "Non-food stores shown on the store map"
+        },
+        {
+            "key": "shop",
+            "value": "trade",
+            "object_types": [
+                "node",
+                "way",
+                "area"
+            ],
+            "description": "Non-food stores shown on the store map"
+        },
+        {
+            "key": "shop",
+            "value": "building_materials",
+            "object_types": [
+                "node",
+                "way",
+                "area"
+            ],
+            "description": "Non-food stores shown on the store map"
+        },
+        {
+            "key": "shop",
+            "value": "paint",
+            "object_types": [
+                "node",
+                "way",
+                "area"
+            ],
+            "description": "Non-food stores shown on the store map"
+        },
+        {
+            "key": "shop",
+            "value": "bathroom_furnishing",
+            "object_types": [
+                "node",
+                "way",
+                "area"
+            ],
+            "description": "Non-food stores shown on the store map"
+        },
+        {
+            "key": "shop",
+            "value": "kitchen",
+            "object_types": [
+                "node",
+                "way",
+                "area"
+            ],
+            "description": "Non-food stores shown on the store map"
+        },
+        {
+            "key": "shop",
+            "value": "clothes",
+            "object_types": [
+                "node",
+                "way",
+                "area"
+            ],
+            "description": "Only stores of selected chains (Pepco, Sportland, Sports Direct)"
+        },
+        {
+            "key": "shop",
+            "value": "shoes",
+            "object_types": [
+                "node",
+                "way",
+                "area"
+            ],
+            "description": "Only stores of selected chains (Pepco, Sportland, Sports Direct)"
+        },
+        {
+            "key": "amenity",
+            "value": "pharmacy",
+            "object_types": [
+                "node",
+                "way",
+                "area"
+            ],
+            "description": "Pharmacies shown on the store map"
+        },
+        {
+            "key": "amenity",
+            "value": "bus_station",
+            "object_types": [
+                "node",
+                "way",
+                "area"
+            ],
+            "description": "Named landmark used to describe where a store is"
+        },
+        {
+            "key": "amenity",
+            "value": "townhall",
+            "object_types": [
+                "node",
+                "way",
+                "area"
+            ],
+            "description": "Named landmark used to describe where a store is"
+        },
+        {
+            "key": "amenity",
+            "value": "marketplace",
+            "object_types": [
+                "node",
+                "way",
+                "area"
+            ],
+            "description": "Named landmark used to describe where a store is"
+        },
+        {
+            "key": "amenity",
+            "value": "hospital",
+            "object_types": [
+                "node",
+                "way",
+                "area"
+            ],
+            "description": "Named landmark used to describe where a store is"
+        },
+        {
+            "key": "amenity",
+            "value": "post_office",
+            "object_types": [
+                "node",
+                "way",
+                "area"
+            ],
+            "description": "Named landmark used to describe where a store is"
+        },
+        {
+            "key": "amenity",
+            "value": "place_of_worship",
+            "object_types": [
+                "node",
+                "way",
+                "area"
+            ],
+            "description": "Named landmark used to describe where a store is"
+        },
+        {
+            "key": "railway",
+            "value": "station",
+            "object_types": [
+                "node",
+                "way",
+                "area"
+            ],
+            "description": "Named landmark used to describe where a store is"
+        },
+        {
+            "key": "railway",
+            "value": "halt",
+            "object_types": [
+                "node",
+                "way",
+                "area"
+            ],
+            "description": "Named landmark used to describe where a store is"
+        },
+        {
+            "key": "tourism",
+            "value": "museum",
+            "object_types": [
+                "node",
+                "way",
+                "area"
+            ],
+            "description": "Named landmark used to describe where a store is"
+        },
+        {
+            "key": "vending",
+            "value": "bottle_return",
+            "object_types": [
+                "node",
+                "way",
+                "area"
+            ],
+            "description": "Bottle return machines (taaraautomaadid) shown next to stores"
+        },
+        {
+            "key": "amenity",
+            "value": "vending_machine",
+            "object_types": [
+                "node",
+                "way",
+                "area"
+            ],
+            "description": "Bottle return points with \"taara\" or \"pandi\" in the name"
+        },
+        {
+            "key": "amenity",
+            "value": "recycling",
+            "object_types": [
+                "node",
+                "way",
+                "area"
+            ],
+            "description": "Bottle return points with \"taara\" or \"pandi\" in the name"
+        },
+        {
+            "key": "name",
+            "object_types": [
+                "node",
+                "way",
+                "area"
+            ],
+            "description": "Store name"
+        },
+        {
+            "key": "name:et",
+            "object_types": [
+                "node",
+                "way",
+                "area"
+            ],
+            "description": "Estonian store name"
+        },
+        {
+            "key": "brand",
+            "object_types": [
+                "node",
+                "way",
+                "area"
+            ],
+            "description": "Store chain, used to group stores and link them to the chain's current leaflets"
+        },
+        {
+            "key": "brand:wikidata",
+            "object_types": [
+                "node",
+                "way",
+                "area"
+            ],
+            "description": "Store chain, used to group stores and link them to the chain's weekly flyer"
+        },
+        {
+            "key": "operator",
+            "object_types": [
+                "node",
+                "way",
+                "area"
+            ],
+            "description": "Store chain when brand is missing"
+        },
+        {
+            "key": "addr:street",
+            "object_types": [
+                "node",
+                "way",
+                "area"
+            ],
+            "description": "Store address"
+        },
+        {
+            "key": "addr:housenumber",
+            "object_types": [
+                "node",
+                "way",
+                "area"
+            ],
+            "description": "Store address; addresses of buildings are also used to fill in a missing store address"
+        },
+        {
+            "key": "addr:city",
+            "object_types": [
+                "node",
+                "way",
+                "area"
+            ],
+            "description": "Store address"
+        },
+        {
+            "key": "addr:place",
+            "object_types": [
+                "node",
+                "way",
+                "area"
+            ],
+            "description": "Store address"
+        },
+        {
+            "key": "addr:postcode",
+            "object_types": [
+                "node",
+                "way",
+                "area"
+            ],
+            "description": "Store address"
+        },
+        {
+            "key": "opening_hours",
+            "object_types": [
+                "node",
+                "way",
+                "area"
+            ],
+            "description": "Opening hours shown on the store page"
+        },
+        {
+            "key": "phone",
+            "object_types": [
+                "node",
+                "way",
+                "area"
+            ],
+            "description": "Phone number shown on the store page"
+        },
+        {
+            "key": "contact:phone",
+            "object_types": [
+                "node",
+                "way",
+                "area"
+            ],
+            "description": "Phone number shown on the store page"
+        },
+        {
+            "key": "website",
+            "object_types": [
+                "node",
+                "way",
+                "area"
+            ],
+            "description": "Link to the store's own page"
+        },
+        {
+            "key": "contact:website",
+            "object_types": [
+                "node",
+                "way",
+                "area"
+            ],
+            "description": "Link to the store's own page"
+        }
+    ]
+}
